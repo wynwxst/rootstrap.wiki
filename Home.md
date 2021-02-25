@@ -11,3 +11,13 @@ Welcome to the rootstrap wiki!
 # What is rootstrap?
 
 Rootstrap is a modern, fast, independent bootstrap for android terminals
+
+# What are the features?
+
+Unlike all other android terminals, this has a specific packaging known as rootpkg, this basically steps out of the usr folder (termux) and creates a folder called rootstrap, this is where all the programs and features that rootstrap uses will be. This is also the first bootstrap to come with a cli file manager, rootfs. And it also has a in-device recovery command `r3covery`. Which will reinstall the bootstrap from scratch. This is also one of the few bootstraps that are able to be laid on top of another bootstrap. uninstalling is supported but so far only for termux in which it erases the program folder.
+
+# Source code?
+Rootstrap will not be open sourced until visibly used.
+
+# License?
+This code is under copyright and cannot be modified or distributed on unofficial places.
